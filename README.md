@@ -1,0 +1,2 @@
+# Quizplatforma
+bu loyiha 
